@@ -26,7 +26,10 @@ char* fbuffer = (char *)malloc(file.tellg());
   for (int i = 0; i < sizeof(fbuffer); i++){
     sum = fbuffer[i] + sum;
   }
-  
+
+FILE *fptr;
+fptr = fopen("archive.ar", "w");
+  fprintf(fptr, sum);
 }
 
 
